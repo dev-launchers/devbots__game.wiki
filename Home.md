@@ -1,1 +1,1 @@
-Welcome to the devbots__game wiki!
+Check out our [wiki](https://github.com/dev-launchers/devbots__general/wiki)!
