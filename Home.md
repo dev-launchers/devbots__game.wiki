@@ -1,1 +1,0 @@
-Check out our [wiki](https://github.com/dev-launchers/devbots__general/wiki)!
